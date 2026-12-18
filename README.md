@@ -41,7 +41,7 @@ customers place orders and write reviews.
 
 **Built with:** Python · Django · Django REST Framework · SQLite
 
-[Try a public API endpoint](https://jmthe3rd-002-site1.ktempurl.com/api/base-info/)
+[Try a live Demo](https://coderr.jm-solutions.at)
 
 #### 📋 [KanMind — Collaborative task management](https://github.com/JMthe3rd/kanmind-backend)
 
