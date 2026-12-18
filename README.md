@@ -141,7 +141,7 @@ verfassen können.
 
 **Technik:** Python · Django · Django REST Framework · SQLite
 
-[Öffentlichen API-Endpunkt ausprobieren](https://jmthe3rd-002-site1.ktempurl.com/api/base-info/)
+[Demo ausprobieren](https://coderr.jm-solutions.at)
 
 #### 📋 [KanMind — Gemeinsame Aufgabenverwaltung](https://github.com/JMthe3rd/kanmind-backend)
 
